@@ -4,7 +4,8 @@
   "description": "My first CI/CD practice project",
   "main": "index.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
@@ -17,5 +18,9 @@
   "bugs": {
     "url": "https://github.com/Bushra-Faleel/cicd-learning/issues"
   },
-  "homepage": "https://github.com/Bushra-Faleel/cicd-learning#readme"
+  "homepage": "https://github.com/Bushra-Faleel/cicd-learning#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0"
+  }
 }
